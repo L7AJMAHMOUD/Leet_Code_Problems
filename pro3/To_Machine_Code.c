@@ -82,6 +82,7 @@ int main()
         printf("%d",*new);
         new++;
     }
+    free(new);
 }
 // lower case clear 
 //lower and uppercase clear
