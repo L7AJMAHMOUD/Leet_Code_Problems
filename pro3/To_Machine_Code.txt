@@ -1,0 +1,9 @@
+-Subject: Conversion of String Characters to Binary Representation (8 bits) :
+
+-if the input string is "abc", the output would be the binary representations of each character: "01100001 01100010 01100011".
+
+-Prototype : int*    stringToBinary(const char* input)
+
+-Programming languages : C / C++ / Java 
+
+-By _L7AJ_MAHMOUD_ .
